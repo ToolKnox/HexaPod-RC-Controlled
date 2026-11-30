@@ -132,6 +132,7 @@ Issues and PRs welcome — especially:
 ## Build resources
 
 - [Bill of Material](https://toolknox.github.io/HexaPod-RC-Controlled/bill-of-material.html)
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=hexapod-rc-controlled)
 
 ## Bill of Material
 
